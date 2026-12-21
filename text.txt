@@ -1,0 +1,622 @@
+{
+ "version": "0.2.2",
+ "extraction": {
+  "schema": 2,
+  "extractedAt": "2026-12-21T03:18:26.584Z",
+  "language": "vi",
+  "root": {
+   "path": "div > div.exercise-chrome-content-for-mobile-zoom > div > div > div.framework-perseus",
+   "elementCount": 1385
+  },
+  "question": "Chọn đồ thị A, B và C.\n\nĐồ thị nào biểu diễn mệnh đề sau:\n\n⟦giới hạn under(x→2^(−))f(x)=−1⟧ ?\n\nChọn tất cả các phương án đúng:",
+  "figures": [
+   {
+    "index": 1,
+    "kind": "image",
+    "alt": "Đồ thị hàm số f được vẽ. Trục x chạy từ -4 đến 4. Đồ thị gồm 2 tập hợp đoạn thẳng và một đường tròn kín. Tập hợp đoạn thẳng thứ nhất bắt đầu từ (-4, 3), đi xuống đến (-3, 1), di chuyển ngang sang phải đến (-1, 1), đi lên đến (0, 5), đi xuống và kết thúc tại một đường tròn hở ở (2, -1). Tập hợp đoạn thẳng thứ hai bắt đầu từ một đường tròn hở ở (2, 3), di chuyển ngang sang phải đến (3, 3), đi lên và kết thúc tại (4, 4). Đường tròn kín được vẽ tại (2, 5).",
+    "src": "https://cdn.kastatic.org/ka-perseus-graphie/b50e2b60579155b5b8835fd6d9bcea19be4b3ae9.svg",
+    "size": {
+     "w": 205,
+     "h": 205
+    },
+    "labels": [
+     {
+      "tex": "\\small{1}",
+      "plain": "1",
+      "x": 0.55,
+      "y": 0.86
+     },
+     {
+      "tex": "\\small{2}",
+      "plain": "2",
+      "x": 0.66,
+      "y": 0.86
+     },
+     {
+      "tex": "\\small{3}",
+      "plain": "3",
+      "x": 0.77,
+      "y": 0.86
+     },
+     {
+      "tex": "\\small{\\llap{-}1}",
+      "plain": "−1",
+      "x": 0.33,
+      "y": 0.86
+     },
+     {
+      "tex": "\\small{\\llap{-}2}",
+      "plain": "−2",
+      "x": 0.22,
+      "y": 0.86
+     },
+     {
+      "tex": "\\small{\\llap{-}3}",
+      "plain": "−3",
+      "x": 0.11,
+      "y": 0.86
+     },
+     {
+      "tex": "\\small{1}",
+      "plain": "1",
+      "x": 0.39,
+      "y": 0.67
+     },
+     {
+      "tex": "\\small{2}",
+      "plain": "2",
+      "x": 0.39,
+      "y": 0.56
+     },
+     {
+      "tex": "\\small{3}",
+      "plain": "3",
+      "x": 0.39,
+      "y": 0.45
+     },
+     {
+      "tex": "\\small{4}",
+      "plain": "4",
+      "x": 0.39,
+      "y": 0.34
+     },
+     {
+      "tex": "\\small{5}",
+      "plain": "5",
+      "x": 0.39,
+      "y": 0.23
+     },
+     {
+      "tex": "\\small{\\llap{-}1}",
+      "plain": "−1",
+      "x": 0.39,
+      "y": 0.89
+     },
+     {
+      "tex": "y",
+      "plain": "y",
+      "x": 0.44,
+      "y": 0.05
+     },
+     {
+      "tex": "x",
+      "plain": "x",
+      "x": 0.94,
+      "y": 0.78
+     },
+     {
+      "tex": "A",
+      "plain": "Một",
+      "x": 0.05,
+      "y": 0.07
+     },
+     {
+      "tex": "\\blueD f",
+      "plain": "f",
+      "x": 0.17,
+      "y": 0.51
+     }
+    ]
+   },
+   {
+    "index": 2,
+    "kind": "image",
+    "alt": "Đồ thị hàm số f được vẽ. Trục x chạy từ -4 đến 4. Đồ thị bao gồm một tập hợp các đoạn thẳng. Tập hợp này bắt đầu từ (-4, -1), đi lên đến (-1, 2), đi xuống đến (0, 1), đi lên qua một vòng tròn mở tại (2, 3) đến (3, 4), đi xuống và kết thúc tại khoảng (4, 3,8).",
+    "src": "https://cdn.kastatic.org/ka-perseus-graphie/7b1b765e8a0c3f0f399443603fc36e75e1354705.svg",
+    "size": {
+     "w": 205,
+     "h": 205
+    },
+    "labels": [
+     {
+      "tex": "\\small{1}",
+      "plain": "1",
+      "x": 0.55,
+      "y": 0.86
+     },
+     {
+      "tex": "\\small{2}",
+      "plain": "2",
+      "x": 0.66,
+      "y": 0.86
+     },
+     {
+      "tex": "\\small{3}",
+      "plain": "3",
+      "x": 0.77,
+      "y": 0.86
+     },
+     {
+      "tex": "\\small{\\llap{-}1}",
+      "plain": "−1",
+      "x": 0.33,
+      "y": 0.86
+     },
+     {
+      "tex": "\\small{\\llap{-}2}",
+      "plain": "−2",
+      "x": 0.22,
+      "y": 0.86
+     },
+     {
+      "tex": "\\small{\\llap{-}3}",
+      "plain": "−3",
+      "x": 0.11,
+      "y": 0.86
+     },
+     {
+      "tex": "\\small{1}",
+      "plain": "1",
+      "x": 0.39,
+      "y": 0.67
+     },
+     {
+      "tex": "\\small{2}",
+      "plain": "2",
+      "x": 0.39,
+      "y": 0.56
+     },
+     {
+      "tex": "\\small{3}",
+      "plain": "3",
+      "x": 0.39,
+      "y": 0.45
+     },
+     {
+      "tex": "\\small{4}",
+      "plain": "4",
+      "x": 0.39,
+      "y": 0.34
+     },
+     {
+      "tex": "\\small{5}",
+      "plain": "5",
+      "x": 0.39,
+      "y": 0.23
+     },
+     {
+      "tex": "\\small{\\llap{-}1}",
+      "plain": "−1",
+      "x": 0.39,
+      "y": 0.89
+     },
+     {
+      "tex": "y",
+      "plain": "y",
+      "x": 0.44,
+      "y": 0.05
+     },
+     {
+      "tex": "x",
+      "plain": "x",
+      "x": 0.94,
+      "y": 0.78
+     },
+     {
+      "tex": "B",
+      "plain": "B",
+      "x": 0.05,
+      "y": 0.07
+     },
+     {
+      "tex": "\\blueD f",
+      "plain": "f",
+      "x": 0.17,
+      "y": 0.51
+     }
+    ]
+   },
+   {
+    "index": 3,
+    "kind": "image",
+    "alt": "Đồ thị hàm số f được vẽ. Trục x chạy từ -4 đến 4. Đồ thị gồm một đường cong và một đoạn thẳng. Đường cong bắt đầu từ (-4, 0), đi lên đến (-1, 2), rồi tiếp tục đi lên đến khoảng x = 2. Đoạn thẳng bắt đầu từ một đường tròn kín tại (2, -1), đi lên và kết thúc tại (4, 5).",
+    "src": "https://cdn.kastatic.org/ka-perseus-graphie/000aa543d73aff85604a6ac222b69764a51109c1.svg",
+    "size": {
+     "w": 205,
+     "h": 205
+    },
+    "labels": [
+     {
+      "tex": "\\small{1}",
+      "plain": "1",
+      "x": 0.55,
+      "y": 0.86
+     },
+     {
+      "tex": "\\small{2}",
+      "plain": "2",
+      "x": 0.66,
+      "y": 0.86
+     },
+     {
+      "tex": "\\small{3}",
+      "plain": "3",
+      "x": 0.77,
+      "y": 0.86
+     },
+     {
+      "tex": "\\small{\\llap{-}1}",
+      "plain": "−1",
+      "x": 0.33,
+      "y": 0.86
+     },
+     {
+      "tex": "\\small{\\llap{-}2}",
+      "plain": "−2",
+      "x": 0.22,
+      "y": 0.86
+     },
+     {
+      "tex": "\\small{\\llap{-}3}",
+      "plain": "−3",
+      "x": 0.11,
+      "y": 0.86
+     },
+     {
+      "tex": "\\small{1}",
+      "plain": "1",
+      "x": 0.39,
+      "y": 0.67
+     },
+     {
+      "tex": "\\small{2}",
+      "plain": "2",
+      "x": 0.39,
+      "y": 0.56
+     },
+     {
+      "tex": "\\small{3}",
+      "plain": "3",
+      "x": 0.39,
+      "y": 0.45
+     },
+     {
+      "tex": "\\small{4}",
+      "plain": "4",
+      "x": 0.39,
+      "y": 0.34
+     },
+     {
+      "tex": "\\small{5}",
+      "plain": "5",
+      "x": 0.39,
+      "y": 0.23
+     },
+     {
+      "tex": "\\small{\\llap{-}1}",
+      "plain": "−1",
+      "x": 0.39,
+      "y": 0.89
+     },
+     {
+      "tex": "y",
+      "plain": "y",
+      "x": 0.44,
+      "y": 0.05
+     },
+     {
+      "tex": "x",
+      "plain": "x",
+      "x": 0.94,
+      "y": 0.78
+     },
+     {
+      "tex": "C",
+      "plain": "C",
+      "x": 0.05,
+      "y": 0.07
+     },
+     {
+      "tex": "\\blueD f",
+      "plain": "f",
+      "x": 0.17,
+      "y": 0.51
+     }
+    ]
+   }
+  ],
+  "tables": [],
+  "inputs": [],
+  "choices": {
+   "verified": false,
+   "source": "clickable list items (<ul>)",
+   "multiple": null,
+   "multipleSource": null,
+   "items": [
+    {
+     "label": "A",
+     "text": "Một\n\n[FIGURE 1]",
+     "checked": "false"
+    },
+    {
+     "label": "B",
+     "text": "[FIGURE 2]",
+     "checked": "false"
+    },
+    {
+     "label": "C",
+     "text": "[FIGURE 3]",
+     "checked": "false"
+    },
+    {
+     "label": "D",
+     "text": "Không có câu trả lời đúng",
+     "checked": "false"
+    }
+   ]
+  },
+  "markers": null,
+  "math": [
+   {
+    "tex": null,
+    "plain": "giới hạn under(x→2^(−))f(x)=−1",
+    "mathml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\"><mstyle displaystyle=\"true\" scriptlevel=\"0\"><munder><mo movablelimits=\"true\"><font dir=\"auto\"><font dir=\"auto\">giới hạn</font></font></mo><mrow><mi><font dir=\"auto\"><font dir=\"auto\">x</font></font></mi><mo accent=\"false\" stretchy=\"false\"><font dir=\"auto\"><font dir=\"auto\">→</font></font></mo><msup><mn><font dir=\"auto\"><font dir=\"auto\">2</font></font></mn><mrow><mo><font dir=\"auto\"><font dir=\"auto\">−</font></font></mo></mrow></msup></mrow></munder><mi><font dir=\"auto\"><font dir=\"auto\">f</font></font></mi><mo stretchy=\"false\"><font dir=\"auto\"><font dir=\"auto\">(</font></font></mo><mi><font dir=\"auto\"><font dir=\"auto\">x</font></font></mi><mo stretchy=\"false\"><font dir=\"auto\"><font dir=\"auto\">)</font></font></mo><mo><font dir=\"auto\"><font dir=\"auto\">=</font></font></mo><mo><font dir=\"auto\"><font dir=\"auto\">−</font></font></mo><mn><font dir=\"auto\"><font dir=\"auto\">1</font></font></mn></mstyle></math>"
+   }
+  ],
+  "detectedKind": "multiple_choice",
+  "warnings": [
+   "Answer choices were found by a heuristic (clickable list items (<ul>)) that has not been verified on a real multiple-choice exercise."
+  ]
+ },
+ "result": null,
+ "log": [
+  "03:10:26.986 INF question changed (mutation) 139bu6astca",
+  "03:10:31.236 INF question changed (manual) 139bu6astca",
+  "03:10:37.079 INF solved solved 4992ms",
+  "03:10:43.851 INF question changed (mutation) 29tu6a6g2fy",
+  "03:10:44.489 INF question changed (manual) 29tu6a6g2fy",
+  "03:10:51.011 INF solved solved 5556ms",
+  "03:11:19.144 INF question changed (mutation) 1ins5vr4ywd",
+  "03:11:23.745 INF question changed (mutation) m8p9cl6of5",
+  "03:11:24.717 INF question changed (manual) m8p9cl6of5",
+  "03:11:27.780 WRN retry 1/2 in 872ms: server",
+  "03:11:33.605 INF solved solved 7973ms",
+  "03:15:27.678 INF question changed (mutation) 25386x3gmp4",
+  "03:15:31.647 INF question changed (mutation) 1sy7rdjfj3i",
+  "03:15:34.756 INF question changed (navigation) 54ginny9ux",
+  "03:15:35.401 INF question changed (mutation) 1kunw9hapwn",
+  "03:17:33.778 INF question changed (mutation) 1un0h06hzjq",
+  "03:17:36.913 INF question changed (mutation) 54ginny9ux",
+  "03:17:37.854 INF question changed (mutation) 2f460q45gzx",
+  "03:17:38.980 INF question changed (mutation) 54ginny9ux",
+  "03:17:40.016 INF question changed (mutation) 2f460q45gzx",
+  "03:17:41.364 INF question changed (mutation) 1f4jff4edyg",
+  "03:17:46.347 INF solved solved 3528ms",
+  "03:17:52.197 INF question changed (mutation) ba811m58mq",
+  "03:17:56.761 INF solved solved 3327ms",
+  "03:18:01.549 INF question changed (mutation) 1q31bijh3s6",
+  "03:18:05.915 INF solved solved 3938ms",
+  "03:18:11.891 INF question changed (mutation) 1yb3j2t07jm",
+  "03:18:16.746 INF solved solved 3698ms",
+  "03:18:25.264 INF question changed (mutation) 2f460q45gzx",
+  "03:18:26.586 INF question changed (mutation) df1ktg9216"
+ ]
+}
+
+
+
+KA SOLVER DOM SNAPSHOT  v0.2.2  2026-12-21T03:19:43.403Z  host=vi.khanacademy.org  viewport=1920x953
+--- exercise tree ---
+<div class="_1yfus1e framework-perseus"> [858,297 592x950]
+  <h2 class="sr-only"> [857,296 1x1]
+    <font> [857,298 49x60]
+      <font> [857,298 49x60] "Câu hỏi"
+  <form name="answerform" class="_1yfus1e"> [858,297 592x950]
+    <div class="framework-perseus"> [858,297 592x950]
+      <div class="perseus-renderer perseus-renderer-responsive"> [858,297 592x950]
+        <div class="deprecated-perseus-container"> [858,297 592x20]
+          <div role="paragraph" class="deprecated-perseus-container"> [858,297 592x20]
+            <font> [858,299 153x16]
+              <font> [858,299 153x16] "Chọn đồ thị A, B và C."
+        <div class="deprecated-perseus-container"> [858,333 592x20]
+          <div role="paragraph" class="deprecated-perseus-container"> [858,333 592x20]
+            <strong> [858,335 241x16]
+              <font> [858,335 241x16]
+                <font> [858,335 241x16] "Đồ thị nào biểu diễn mệnh đề sau:"
+        <div class="deprecated-perseus-container"> [858,369 592x33]
+          <div role="paragraph" class="deprecated-perseus-container"> [858,369 592x33]
+            <span> [858,372 125x16]
+              <span> [858,372 0x16]
+              <span> [858,372 125x16]
+                <span class="mathjax-wrapper"> [858,369 125x33]
+                  <mjx-container> [858,370 125x19] math: giới hạn under(x→2^(−))f(x)=−1
+                  <span aria-hidden="true" class="mathjax-selectable"> [858,369 125x33]
+                    <span class="copy-menu-hack"> [858,369 0x20]
+                      <font> [858,369 0x20]
+                        <font> [858,369 0x20] "‍"
+                    <svg> [858,369 125x33] shapes=0
+              <span> [983,372 0x16]
+            <font> [983,372 7x16]
+              <font> [983,372 7x16] "?"
+        <div class="deprecated-perseus-container"> [858,426 592x821]
+          <div class="deprecated-perseus-container"> [858,426 592x821]
+            <div class="perseus-widget-container widget-block"> [858,426 592x821]
+              <fieldset class="perseus_yewUvpCl"> [858,426 592x821]
+                <legend aria-hidden="true" class="perseus_WyGpYl3q"> [858,426 233x20]
+                  <font> [858,428 233x16]
+                    <font> [858,428 233x16] "Chọn tất cả các phương án đúng:"
+                  <span class="perseus_BBUb6qxc"> [1090,425 1x1]
+                    <font> [1090,427 64x16]
+                      <font> [1090,427 64x16] "Bắt buộc"
+                <div role="group"> [858,462 576x785]
+                  <ul role="list" class="perseus_ejJezW-c"> [858,464 576x781]
+                    <li role="listitem" class="perseus_hm3uu-sq"> [858,464 576x237]
+                      <button type="button" aria-label="(Đáp án A)" aria-pressed="false" class="perseus_C4cWo-dY perseus_JsUZt48D"> [874,480 32x32 cursor:pointer]
+                        <span> [878,490 23x12 cursor:pointer]
+                          <font> [878,490 23x12 cursor:pointer]
+                            <font> [878,490 23x12 cursor:pointer] "Một"
+                      <div class="perseus_zAWs4E3G"> [922,480 496x205]
+                        <div> [922,480 496x205]
+                          <div class="perseus-renderer perseus-renderer-responsive"> [922,480 496x205]
+                            <div class="deprecated-perseus-container perseus-paragraph-centered"> [922,574 205x16]
+                              <div class="deprecated-perseus-container"> [922,574 205x16]
+                                <div class="unresponsive-svg-image"> [922,480 205x205]
+                                  <img class="image-loader-img"> [922,480 205x205] src=…hie/b50e2b60579155b5b8835fd6d9bcea19be4b3ae9.svg
+                                  <div class="graphie-container"> [922,480 205x205]
+                                    <div aria-hidden="true" class="graphie"> [922,480 205x205]
+                    <li role="listitem" class="perseus_hm3uu-sq"> [858,703 576x237]
+                      <button type="button" aria-label="(Đáp án B)" aria-pressed="false" class="perseus_C4cWo-dY perseus_JsUZt48D"> [874,719 32x32 cursor:pointer]
+                        <span> [886,729 8x12 cursor:pointer]
+                          <font> [886,729 8x12 cursor:pointer]
+                            <font> [886,729 8x12 cursor:pointer] "B"
+                      <div class="perseus_zAWs4E3G"> [922,719 496x205]
+                        <div> [922,719 496x205]
+                          <div class="perseus-renderer perseus-renderer-responsive"> [922,719 496x205]
+                            <div class="deprecated-perseus-container perseus-paragraph-centered"> [922,813 205x16]
+                              <div class="deprecated-perseus-container"> [922,813 205x16]
+                                <div class="unresponsive-svg-image"> [922,719 205x205]
+                                  <img class="image-loader-img"> [922,719 205x205] src=…hie/7b1b765e8a0c3f0f399443603fc36e75e1354705.svg
+                                  <div class="graphie-container"> [922,719 205x205]
+                                    <div aria-hidden="true" class="graphie"> [922,719 205x205]
+                    <li role="listitem" class="perseus_hm3uu-sq"> [858,942 576x237]
+                      <button type="button" aria-label="(Đáp án C)" aria-pressed="false" class="perseus_C4cWo-dY perseus_JsUZt48D"> [874,958 32x32 cursor:pointer]
+                        <span> [886,968 8x12 cursor:pointer]
+                          <font> [886,968 8x12 cursor:pointer]
+                            <font> [886,968 8x12 cursor:pointer] "C"
+                      <div class="perseus_zAWs4E3G"> [922,958 496x205]
+                        <div> [922,958 496x205]
+                          <div class="perseus-renderer perseus-renderer-responsive"> [922,958 496x205]
+                            <div class="deprecated-perseus-container perseus-paragraph-centered"> [922,1052 205x16]
+                              <div class="deprecated-perseus-container"> [922,1052 205x16]
+                                <div class="unresponsive-svg-image"> [922,958 205x205]
+                                  <img class="image-loader-img"> [922,958 205x205] src=…hie/000aa543d73aff85604a6ac222b69764a51109c1.svg
+                                  <div class="graphie-container"> [922,958 205x205]
+                                    <div aria-hidden="true" class="graphie"> [922,958 205x205]
+                    <li role="listitem" class="perseus_hm3uu-sq"> [858,1181 576x64]
+                      <button type="button" aria-label="(Đáp án D)" aria-pressed="false" class="perseus_C4cWo-dY perseus_JsUZt48D"> [874,1197 32x32 cursor:pointer]
+                        <span> [885,1207 9x12 cursor:pointer]
+                          <font> [885,1207 9x12 cursor:pointer]
+                            <font> [885,1207 9x12 cursor:pointer] "D"
+                      <div class="perseus_zAWs4E3G"> [922,1203 496x20]
+                        <div> [922,1203 496x20]
+                          <font> [922,1205 179x16]
+                            <font> [922,1205 179x16] "Không có câu trả lời đúng"
+    <div class="framework-perseus _j8rqa3"> [908,1271 542x0]
+      <div> [908,1271 542x0]
+--- popups / options found ---
+<div role="region" class="wb-view-default-002e642c wb-accordion-section-contentWrapper-f5b714b2 wb-accordion-section…"> [18,276 380x659]
+  <div class="_1rpiu3a wb-view-default-002e642c"> [18,276 380x659]
+    <div class="wb-view-default-002e642c"> [34,277 348x72]
+      <div class="wb-view-default-002e642c wb-cell-core-wrapper-e7bcfbd9 wb-cell-core-detail-e7bcfbd9 wb-com…"> [34,277 348x72]
+        <div class="wb-view-default-002e642c wb-cell-core-accessory-e7bcfbd9 wb-cell-core-accessoryLeft-e7bcfb…"> [44,293 12x40]
+          <button type="button" aria-label="Trước đó trong khóa học" data-testid="course-previous-nav" class="_1n5psic wb-add-style-button-16c4ff50 wb-clickable-reset-91978f6e wb-clickable-link-91978f…"> [32,309 24x24 cursor:pointer]
+            <span class="wb-phosphor-icon-svg-82f893b5 wb-phosphor-icon-small-82f893b5 wb-phosphor-icon-mirroredInR…"> [36,313 16x16 cursor:pointer]
+        <div class="wb-view-default-002e642c wb-cell-core-content-e7bcfbd9"> [72,294 271x38]
+          <h3 class="wb-text-text-e9beb3a5 wb-text-header-e9beb3a5 wb-heading-heading-83bddb1f wb-heading-small…"> [72,294 271x16]
+            <a tabindex="0" class="_1pmxp0a6 wb-link-core-shared-172541b7 wb-link-core-rest-172541b7"> [72,294 186x16 cursor:pointer]
+              <font> [72,296 234x12 cursor:pointer]
+                <font> [72,296 234x12 cursor:pointer] "Khóa học: Toán lớp 11 (Việt Nam)"
+            <font> [262,294 8x16]
+              <font> [262,296 8x12] ">"
+            <a tabindex="0" class="_1pow6bxj wb-link-core-shared-172541b7 wb-link-core-rest-172541b7"> [273,294 70x16 cursor:pointer]
+              <font> [273,296 70x12 cursor:pointer]
+                <font> [273,296 70x12 cursor:pointer] "Chương 5"
+          <span class="wb-text-text-e9beb3a5 wb-body-text-bodyText-07441052 wb-body-text-mediumBold-07441052"> [72,312 271x20]
+            <font> [99,314 217x16]
+              <font> [99,314 217x16] "Bài học 2: Giới hạn của hàm số"
+        <div class="wb-view-default-002e642c wb-cell-core-accessory-e7bcfbd9 wb-cell-core-accessoryRight-e7bcf…"> [359,293 12x40]
+          <button type="button" aria-label="kế trong học" data-testid="course-next-nav" class="_1elcnyn wb-add-style-button-16c4ff50 wb-clickable-reset-91978f6e wb-clickable-link-91978f…"> [359,309 24x24 cursor:pointer]
+            <span class="wb-phosphor-icon-svg-82f893b5 wb-phosphor-icon-small-82f893b5 wb-phosphor-icon-mirroredInR…"> [363,313 16x16 cursor:pointer]
+    <div class="_63270q wb-view-default-002e642c"> [34,349 348x574]
+      <ul data-testid="learnable-content-cells"> [34,-1415 333x3784]
+        <li> [34,-1415 333x72]
+          <span> [34,-1415 333x72]
+            <a class="wb-clickable-reset-91978f6e wb-clickable-link-91978f6e wb-cell-core-wrapper-e7bcfbd9 wb-ce…"> [34,-1415 333x72 cursor:pointer]
+              <div class="wb-view-default-002e642c wb-cell-core-accessory-e7bcfbd9 wb-cell-core-accessoryLeft-e7bcfb…"> [50,-1398 24x38 cursor:pointer]
+                <div class="wb-view-default-002e642c"> [50,-1398 24x38 cursor:pointer]
+              <div class="wb-view-default-002e642c wb-cell-core-content-e7bcfbd9"> [90,-1389 245x20 cursor:pointer]
+                <div tabindex="0" class="wb-text-text-e9beb3a5 wb-body-text-bodyText-07441052 wb-body-text-mediumMedium-07441052"> [90,-1389 245x20 cursor:pointer]
+              <div class="wb-view-default-002e642c wb-cell-core-accessory-e7bcfbd9 wb-cell-core-accessoryRight-e7bcf…"> [351,-1379 0x0 cursor:pointer]
+        <li> [34,-1343 333x72]
+          <span> [34,-1343 333x72]
+            <a class="wb-clickable-reset-91978f6e wb-clickable-link-91978f6e wb-cell-core-wrapper-e7bcfbd9 wb-ce…"> [34,-1343 333x72 cursor:pointer]
+              <div class="wb-view-default-002e642c wb-cell-core-accessory-e7bcfbd9 wb-cell-core-accessoryLeft-e7bcfb…"> [50,-1326 24x38 cursor:pointer]
+                <div class="wb-view-default-002e642c"> [50,-1326 24x38 cursor:pointer]
+              <div class="wb-view-default-002e642c wb-cell-core-content-e7bcfbd9"> [90,-1317 245x20 cursor:pointer]
+                <div tabindex="0" class="wb-text-text-e9beb3a5 wb-body-text-bodyText-07441052 wb-body-text-mediumMedium-07441052"> [90,-1317 245x20 cursor:pointer]
+              <div class="wb-view-default-002e642c wb-cell-core-accessory-e7bcfbd9 wb-cell-core-accessoryRight-e7bcf…"> [351,-1307 0x0 cursor:pointer]
+        <li> [34,-1271 333x72]
+          <span> [34,-1271 333x72]
+            <a class="wb-clickable-reset-91978f6e wb-clickable-link-91978f6e wb-cell-core-wrapper-e7bcfbd9 wb-ce…"> [34,-1271 333x72 cursor:pointer]
+              <div class="wb-view-default-002e642c wb-cell-core-accessory-e7bcfbd9 wb-cell-core-accessoryLeft-e7bcfb…"> [50,-1254 24x38 cursor:pointer]
+                <div class="wb-view-default-002e642c"> [50,-1254 24x38 cursor:pointer]
+              <div class="wb-view-default-002e642c wb-cell-core-content-e7bcfbd9"> [90,-1245 245x20 cursor:pointer]
+                <div tabindex="0" class="wb-text-text-e9beb3a5 wb-body-text-bodyText-07441052 wb-body-text-mediumMedium-07441052"> [90,-1245 245x20 cursor:pointer]
+              <div class="wb-view-default-002e642c wb-cell-core-accessory-e7bcfbd9 wb-cell-core-accessoryRight-e7bcf…"> [351,-1235 0x0 cursor:pointer]
+        <li> [34,-1199 333x72]
+          <span> [34,-1199 333x72]
+            <a class="wb-clickable-reset-91978f6e wb-clickable-link-91978f6e wb-cell-core-wrapper-e7bcfbd9 wb-ce…"> [34,-1199 333x72 cursor:pointer]
+              <div class="wb-view-default-002e642c wb-cell-core-accessory-e7bcfbd9 wb-cell-core-accessoryLeft-e7bcfb…"> [50,-1182 24x38 cursor:pointer]
+                <div class="wb-view-default-002e642c"> [50,-1182 24x38 cursor:pointer]
+              <div class="wb-view-default-002e642c wb-cell-core-content-e7bcfbd9"> [90,-1173 245x20 cursor:pointer]
+                <div tabindex="0" class="wb-text-text-e9beb3a5 wb-body-text-bodyText-07441052 wb-body-text-mediumMedium-07441052"> [90,-1173 245x20 cursor:pointer]
+              <div class="wb-view-default-002e642c wb-cell-core-accessory-e7bcfbd9 wb-cell-core-accessoryRight-e7bcf…"> [351,-1163 0x0 cursor:pointer]
+        <li> [34,-1127 333x92]
+          <span> [34,-1127 333x92]
+            <a class="wb-clickable-reset-91978f6e wb-clickable-link-91978f6e wb-cell-core-wrapper-e7bcfbd9 wb-ce…"> [34,-1127 333x92 cursor:pointer]
+              <div class="wb-view-default-002e642c wb-cell-core-accessory-e7bcfbd9 wb-cell-core-accessoryLeft-e7bcfb…"> [50,-1093 24x24 cursor:pointer]
+                <div role="img" aria-label="80 trên 100 điểm Tinh thông" class="_1gu5oa75 wb-view-default-002e642c"> [50,-1093 24x24 cursor:pointer]
+              <div class="wb-view-default-002e642c wb-cell-core-content-e7bcfbd9"> [90,-1101 245x40 cursor:pointer]
+                <div tabindex="0" class="wb-text-text-e9beb3a5 wb-body-text-bodyText-07441052 wb-body-text-mediumMedium-07441052"> [90,-1101 245x20 cursor:pointer]
+                <span class="wb-text-text-e9beb3a5 wb-body-text-bodyText-07441052 wb-body-text-smallMedium-07441052 wb-…"> [90,-1079 245x18 cursor:pointer] "Thành thạo • 100%"
+              <div class="wb-view-default-002e642c wb-cell-core-accessory-e7bcfbd9 wb-cell-core-accessoryRight-e7bcf…"> [351,-1081 0x0 cursor:pointer]
+        <li> [34,-1035 333x92]
+          <span> [34,-1035 333x92]
+            <a class="wb-clickable-reset-91978f6e wb-clickable-link-91978f6e wb-cell-core-wrapper-e7bcfbd9 wb-ce…"> [34,-1035 333x92 cursor:pointer]
+              <div class="wb-view-default-002e642c wb-cell-core-accessory-e7bcfbd9 wb-cell-core-accessoryLeft-e7bcfb…"> [50,-1001 24x24 cursor:pointer]
+                <div role="img" aria-label="80 trên 100 điểm Tinh thông" class="_1gu5oa75 wb-view-default-002e642c"> [50,-1001 24x24 cursor:pointer]
+              <div class="wb-view-default-002e642c wb-cell-core-content-e7bcfbd9"> [90,-1009 245x40 cursor:pointer]
+                <div tabindex="0" class="wb-text-text-e9beb3a5 wb-body-text-bodyText-07441052 wb-body-text-mediumMedium-07441052"> [90,-1009 245x20 cursor:pointer]
+                <span class="wb-text-text-e9beb3a5 wb-body-text-bodyText-07441052 wb-body-text-smallMedium-07441052 wb-…"> [90,-987 245x18 cursor:pointer] "Thành thạo • 100%"
+              <div class="wb-view-default-002e642c wb-cell-core-accessory-e7bcfbd9 wb-cell-core-accessoryRight-e7bcf…"> [351,-989 0x0 cursor:pointer]
+        <li> [34,-943 333x92]
+          <span> [34,-943 333x92]
+            <a class="wb-clickable-reset-91978f6e wb-clickable-link-91978f6e wb-cell-core-wrapper-e7bcfbd9 wb-ce…"> [34,-943 333x92 cursor:pointer]
+              <div class="wb-view-default-002e642c wb-cell-core-accessory-e7bcfbd9 wb-cell-core-accessoryLeft-e7bcfb…"> [50,-909 24x24 cursor:pointer]
+                <div role="img" aria-label="80 trên 100 điểm Tinh thông" class="_1gu5oa75 wb-view-default-002e642c"> [50,-909 24x24 cursor:pointer]
+<ul role="menu" aria-label="Menu chính" class="_yu2eud wb-view-default-002e642c"> [0,0 0x0]
+  <button role="menuitem" type="button" tabindex="0" aria-expanded="false" aria-haspopup="true" class="_19hddgvn wb-add-style-button-16c4ff50 wb-clickable-reset-91978f6e wb-clickable-link-91978…"> [0,0 0x0 cursor:pointer]
+    <span data-testid="math" class="wb-text-text-e9beb3a5 wb-body-text-bodyText-07441052 wb-body-text-mediumMedium-07441052"> [0,0 0x0 cursor:pointer]
+      <font> [0,0 0x0 cursor:pointer]
+        <font> [0,0 0x0 cursor:pointer] "Bài học (theo lớp)"
+    <span data-testid="caret-icon" class="_13cky6nt wb-phosphor-icon-svg-82f893b5 wb-phosphor-icon-small-82f893b5 wb-phosphor-icon-m…"> [0,0 0x0 cursor:pointer]
+  <button role="menuitem" type="button" tabindex="-1" aria-expanded="false" aria-haspopup="true" class="_19hddgvn wb-add-style-button-16c4ff50 wb-clickable-reset-91978f6e wb-clickable-link-91978…"> [0,0 0x0 cursor:pointer]
+    <span data-testid="math" class="wb-text-text-e9beb3a5 wb-body-text-bodyText-07441052 wb-body-text-mediumMedium-07441052"> [0,0 0x0 cursor:pointer]
+      <font> [0,0 0x0 cursor:pointer]
+        <font> [0,0 0x0 cursor:pointer] "Toán học (theo chuyên đề)"
+    <span data-testid="caret-icon" class="_13cky6nt wb-phosphor-icon-svg-82f893b5 wb-phosphor-icon-small-82f893b5 wb-phosphor-icon-m…"> [0,0 0x0 cursor:pointer]
+  <button role="menuitem" type="button" tabindex="-1" aria-expanded="false" aria-haspopup="true" class="_19hddgvn wb-add-style-button-16c4ff50 wb-clickable-reset-91978f6e wb-clickable-link-91978…"> [0,0 0x0 cursor:pointer]
+    <span data-testid="college-careers-more" class="wb-text-text-e9beb3a5 wb-body-text-bodyText-07441052 wb-body-text-mediumMedium-07441052"> [0,0 0x0 cursor:pointer]
+      <font> [0,0 0x0 cursor:pointer]
+        <font> [0,0 0x0 cursor:pointer] "Kỹ năng đời sống"
+    <span data-testid="caret-icon" class="_13cky6nt wb-phosphor-icon-svg-82f893b5 wb-phosphor-icon-small-82f893b5 wb-phosphor-icon-m…"> [0,0 0x0 cursor:pointer]
+  <button role="menuitem" type="button" tabindex="-1" aria-expanded="false" aria-haspopup="true" class="_19hddgvn wb-add-style-button-16c4ff50 wb-clickable-reset-91978f6e wb-clickable-link-91978…"> [0,0 0x0 cursor:pointer]
+    <span data-testid="computing" class="wb-text-text-e9beb3a5 wb-body-text-bodyText-07441052 wb-body-text-mediumMedium-07441052"> [0,0 0x0 cursor:pointer]
+      <font> [0,0 0x0 cursor:pointer]
+        <font> [0,0 0x0 cursor:pointer] "Khoa học máy tính và lập trình"
+    <span data-testid="caret-icon" class="_13cky6nt wb-phosphor-icon-svg-82f893b5 wb-phosphor-icon-small-82f893b5 wb-phosphor-icon-m…"> [0,0 0x0 cursor:pointer]
+  <button role="menuitem" type="button" tabindex="-1" aria-expanded="false" aria-haspopup="true" class="_19hddgvn wb-add-style-button-16c4ff50 wb-clickable-reset-91978f6e wb-clickable-link-91978…"> [0,0 0x0 cursor:pointer]
+    <span data-testid="khan-for-educators" class="wb-text-text-e9beb3a5 wb-body-text-bodyText-07441052 wb-body-text-mediumMedium-07441052"> [0,0 0x0 cursor:pointer]
+      <font> [0,0 0x0 cursor:pointer]
+        <font> [0,0 0x0 cursor:pointer] "Dành cho Giáo viên & Quản lý"
+    <span data-testid="caret-icon" class="_13cky6nt wb-phosphor-icon-svg-82f893b5 wb-phosphor-icon-small-82f893b5 wb-phosphor-icon-m…"> [0,0 0x0 cursor:pointer]
