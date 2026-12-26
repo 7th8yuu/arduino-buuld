@@ -42,18 +42,22 @@ $('b'+i).value=d.b;$('bt'+i).textContent=d.b;$('m'+i).value=d.mode;
 $('p'+i).value=d.period;$('pt'+i).textContent=(d.period/1000).toFixed(1)})}
 let wait={};
 const U=n=>`6e40000${n}-b5a3-f393-e0a9-e50e24dcca9e`;
-function send(t){if(!rx)return;const c=rx;
+function send(t){if(!rx)return;if(window.AndroidBle){AndroidBle.send(t);return}const c=rx;
 q=q.then(()=>c.writeValue(new TextEncoder().encode(t))).catch(()=>{})}
 function set(i,k,v){S[i][k]=v;draw();clearTimeout(wait[i+k]);
 const c=k=='on'?(v?'on':'off'):k=='b'?v:k=='mode'?'m'+v:'p'+v;
 wait[i+k]=setTimeout(()=>send(`${i+1} ${c}`),80)}
 function all(v){set(0,'on',v);set(1,'on',v)}
 function timer(m){send('t '+m);$('left').textContent=m?`đã đặt ${m} phút`:'không'}
-function onData(e){buf+=new TextDecoder().decode(e.target.value);
+function onData(e){feed(new TextDecoder().decode(e.target.value))}
+function feed(t){buf+=t;
 let l=buf.split('\n');buf=l.pop();
 l.forEach(x=>{const [n,on,b,mode,period]=x.split(',').map(Number);
 if(S[n-1])S[n-1]={on,b,mode,period}});draw()}
+window.bleData=feed;
+window.bleState=(ok,msg)=>{rx=ok?true:null;$('conn').textContent=msg;if(ok){buf='';send('?')}};
 async function connect(){
+if(window.AndroidBle){AndroidBle.connect();return}
 if(!navigator.bluetooth){alert('Trình duyệt này không hỗ trợ Web Bluetooth. Dùng Chrome (Android) hoặc Bluefy (iPhone).');return}
 try{const dev=await navigator.bluetooth.requestDevice({filters:[{services:[U(1)]}]});
 dev.addEventListener('gattserverdisconnected',()=>{rx=null;$('conn').textContent='Mất kết nối, bấm để nối lại'});

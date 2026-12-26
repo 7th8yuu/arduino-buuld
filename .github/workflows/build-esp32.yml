@@ -1,0 +1,27 @@
+name: Build ESP32-C3 firmware
+
+on:
+  push:
+    paths:
+      - "esp32c3_2den/**"
+      - ".github/workflows/build-esp32.yml"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: arduino/setup-arduino-cli@v2
+      - name: Cai core ESP32
+        run: |
+          arduino-cli config init
+          arduino-cli config add board_manager.additional_urls https://espressif.github.io/arduino-esp32/package_esp32_index.json
+          arduino-cli core update-index
+          arduino-cli core install esp32:esp32
+      - name: Bien dich
+        run: arduino-cli compile --fqbn esp32:esp32:esp32c3:CDCOnBoot=cdc,PartitionScheme=huge_app --output-dir build esp32c3_2den
+      - uses: actions/upload-artifact@v4
+        with:
+          name: esp32c3-2den-firmware
+          path: build/*.bin

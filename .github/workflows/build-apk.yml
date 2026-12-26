@@ -6,6 +6,7 @@ on:
     paths:
       - "android/**"
       - "tools/extract_web.py"
+      - "docs/index.html"
       - "esp8266_led_controller/web_pages.h"
       - ".github/workflows/build-apk.yml"
   workflow_dispatch:
@@ -51,7 +52,7 @@ jobs:
           BT=$(ls -d "$ANDROID_HOME"/build-tools/* | sort -V | tail -1)
           "$BT/aapt2" dump badging "$APK" | grep -E "^(package|sdkVersion|minSdkVersion|targetSdkVersion|application-label|launchable-activity|uses-permission)" | tee badging.log
           unzip -l "$APK" > files.log
-          for f in assets/app.html assets/ui.css assets/shim.js classes.dex; do
+          for f in assets/app.html assets/ui.css assets/ble.html assets/shim.js classes.dex; do
             grep -q " $f\$" files.log || { echo "::error title=APK thieu file::$f"; exit 1; }
           done
           grep -q "name='com.ledctl.app'" badging.log

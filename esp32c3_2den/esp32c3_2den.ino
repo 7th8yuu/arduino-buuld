@@ -5,6 +5,8 @@
   Lenh (Serial hoac BLE): "1 50" do sang, "1 on", "1 off",
     "1 m3" hieu ung (0..5), "1 p500" chu ky ms, "t 15" hen tat (phut), "?"
   Arduino IDE: Tools > Partition Scheme > Huge APP
+  Nut BOOT (GPIO9): nhan = tat -> den 1 -> den 2 -> tat
+                    giu  = tang sang, buong roi giu lai = giam sang
 */
 #include <WiFi.h>
 #include <WebServer.h>
@@ -15,6 +17,7 @@
 #include <math.h>
 
 const int      PIN_DEN[2] = {0, 3};
+const int      PIN_BTN = 9;          // nut BOOT onboard
 const uint32_t PWM_FREQ = 5000;
 const uint8_t  PWM_BITS = 10;
 const int      PWM_MAX  = (1 << PWM_BITS) - 1;
@@ -88,6 +91,35 @@ void runCmd(String s) {
     if (v > 0) d.b = constrain(v, 1, 100);
   }
   changed();
+}
+
+void shortPress() {
+  if (!den[0].on && !den[1].on)      den[0].on = 1;                  // tat -> den 1
+  else if (den[0].on && !den[1].on) { den[0].on = 0; den[1].on = 1; } // den 1 -> den 2
+  else                              { den[0].on = 0; den[1].on = 0; } // -> tat
+  changed();
+  sendStatus();
+}
+
+void button() {
+  static bool raw = HIGH, state = HIGH, holding = false;
+  static uint32_t rawAt = 0, downAt = 0, stepAt = 0;
+  static int dir = 1;
+  uint32_t now = millis();
+  bool r = digitalRead(PIN_BTN);
+  if (r != raw) { raw = r; rawAt = now; }
+  if (now - rawAt >= 30 && raw != state) {   // chong doi
+    state = raw;
+    if (state == LOW) { downAt = now; holding = false; }
+    else if (!holding) shortPress();
+    else if (den[0].on || den[1].on) { dir = -dir; sendStatus(); }
+  }
+  if (state == LOW && now - downAt >= 500 && now - stepAt >= 30) {
+    holding = true;
+    stepAt = now;
+    for (int i = 0; i < 2; i++)
+      if (den[i].on) { den[i].b = constrain(den[i].b + dir, 1, 100); changed(); }
+  }
 }
 
 void bleInit() {
@@ -233,6 +265,7 @@ void handleSet() {
 
 void setup() {
   Serial.begin(115200);
+  pinMode(PIN_BTN, INPUT_PULLUP);
   prefs.begin("den", false);
   if (prefs.getBytesLength("den") == sizeof(den)) prefs.getBytes("den", den, sizeof(den));
 
@@ -275,6 +308,7 @@ void loop() {
     changed();
   }
 
+  button();
   effects();
   if (dirty && millis() - dirtyAt > 3000) save();   // do ghi flash
   delay(2);

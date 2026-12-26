@@ -347,6 +347,14 @@ class MainActivity : Activity() {
         }
         col.addView(toggle)
 
+        val ble = TextView(this)
+        ble.text = "Điều khiển đèn Bluetooth"
+        ble.setTextColor(ACCENT)
+        ble.setTextSize(TypedValue.COMPLEX_UNIT_SP, 15f)
+        ble.setPadding(dp(12), dp(8), dp(12), dp(12))
+        ble.setOnClickListener { startActivity(android.content.Intent(this, BleActivity::class.java)) }
+        col.addView(ble)
+
         form = LinearLayout(this)
         form.orientation = LinearLayout.VERTICAL
         form.visibility = View.GONE

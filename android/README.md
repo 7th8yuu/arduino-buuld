@@ -59,3 +59,9 @@ Repo là open source nên khoá ký để công khai ở `keystore/` (file `ledc
 Đổi lại, ai cũng có thể tạo APK có chữ ký này, vì vậy chỉ cài APK tải từ repo của bạn.
 Đừng dùng khoá này cho app khác. Dấu vân tay SHA-256 của khoá ghi ở `keystore/sha256.txt`,
 workflow sẽ báo lỗi nếu APK ký bằng khoá khác. Đổi khoá thì bản cài trước phải gỡ đi cài lại.
+
+## Đèn Bluetooth (ESP32-C3)
+
+Biểu tượng "Đèn BLE" (hoặc dòng "Điều khiển đèn Bluetooth" ở màn hình chờ) điều khiển firmware
+`esp32c3_2den` qua BLE (Nordic UART). Giao diện lấy từ `docs/index.html`, mã nối nằm ở `BleActivity.kt`.
+App nhớ thiết bị đã nối lần trước. Kết nối không có mật khẩu.

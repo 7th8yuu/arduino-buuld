@@ -67,6 +67,8 @@ def main() -> None:
     css = read_array(text, "PAGE_CSS")
     (out / "app.html").write_text(html, encoding="utf-8", newline="")
     (out / "ui.css").write_text(css, encoding="utf-8", newline="")
+    ble = (ROOT / "docs" / "index.html").read_text(encoding="utf-8")   # trang den Bluetooth
+    (out / "ble.html").write_text(ble, encoding="utf-8", newline="")
     print("app.html %d byte, ui.css %d byte -> %s" % (len(html.encode()), len(css.encode()), out))
 
 
