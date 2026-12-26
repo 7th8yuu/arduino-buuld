@@ -1,0 +1,66 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Điều khiển đèn</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;padding:16px;font-family:system-ui,sans-serif;background:#111827;color:#f3f4f6;max-width:480px;margin:auto}
+h1{font-size:22px;text-align:center}
+.card{background:#1f2937;border-radius:16px;padding:16px;margin-bottom:14px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+input[type=range]{width:100%;height:36px;accent-color:#fbbf24}
+button,select{font-size:16px;padding:12px;border:0;border-radius:10px;background:#374151;color:#fff}
+button.on{background:#f59e0b;color:#111}
+select{width:100%;margin:6px 0}
+label{font-size:14px;color:#9ca3af}
+.row button{flex:1}
+</style></head><body>
+<h1>💡 Điều khiển đèn</h1>
+<div class="card"><button id="conn" class="on" style="width:100%" onclick="connect()">Kết nối Bluetooth</button></div>
+<div id="cards"></div>
+<div class="card">
+<div class="row"><button onclick="all(1)">Bật cả hai</button><button onclick="all(0)">Tắt cả hai</button></div>
+<p><label>Hẹn giờ tắt: <span id="left">không</span></label></p>
+<div class="row"><button onclick="timer(5)">5p</button><button onclick="timer(15)">15p</button>
+<button onclick="timer(30)">30p</button><button onclick="timer(0)">Hủy</button></div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const MODES=['Sáng đều','Nhấp nháy','Nháy so le','Thở','SOS','Ánh nến'];
+let S=[0,1].map(()=>({on:0,b:30,mode:0,period:1000}));
+let rx=null,buf='',q=Promise.resolve();
+for(let i=0;i<2;i++)$('cards').innerHTML+=`<div class="card">
+<div class="row"><b>Đèn ${i+1}</b><button id="on${i}" style="flex:0 0 90px" onclick="set(${i},'on',S[${i}].on?0:1)">--</button></div>
+<label>Độ sáng <span id="bt${i}"></span>%</label>
+<input id="b${i}" type="range" min="1" max="100" oninput="set(${i},'b',+this.value)">
+<select id="m${i}" onchange="set(${i},'mode',+this.value)">${MODES.map((m,n)=>`<option value="${n}">${m}</option>`).join('')}</select>
+<label>Chu kỳ hiệu ứng <span id="pt${i}"></span> giây (nhỏ = nhanh)</label>
+<input id="p${i}" type="range" min="200" max="3000" step="100" oninput="set(${i},'period',+this.value)">
+</div>`;
+function draw(){S.forEach((d,i)=>{
+$('on'+i).textContent=d.on?'BẬT':'TẮT';$('on'+i).className=d.on?'on':'';
+$('b'+i).value=d.b;$('bt'+i).textContent=d.b;$('m'+i).value=d.mode;
+$('p'+i).value=d.period;$('pt'+i).textContent=(d.period/1000).toFixed(1)})}
+let wait={};
+const U=n=>`6e40000${n}-b5a3-f393-e0a9-e50e24dcca9e`;
+function send(t){if(!rx)return;const c=rx;
+q=q.then(()=>c.writeValue(new TextEncoder().encode(t))).catch(()=>{})}
+function set(i,k,v){S[i][k]=v;draw();clearTimeout(wait[i+k]);
+const c=k=='on'?(v?'on':'off'):k=='b'?v:k=='mode'?'m'+v:'p'+v;
+wait[i+k]=setTimeout(()=>send(`${i+1} ${c}`),80)}
+function all(v){set(0,'on',v);set(1,'on',v)}
+function timer(m){send('t '+m);$('left').textContent=m?`đã đặt ${m} phút`:'không'}
+function onData(e){buf+=new TextDecoder().decode(e.target.value);
+let l=buf.split('\n');buf=l.pop();
+l.forEach(x=>{const [n,on,b,mode,period]=x.split(',').map(Number);
+if(S[n-1])S[n-1]={on,b,mode,period}});draw()}
+async function connect(){
+if(!navigator.bluetooth){alert('Trình duyệt này không hỗ trợ Web Bluetooth. Dùng Chrome (Android) hoặc Bluefy (iPhone).');return}
+try{const dev=await navigator.bluetooth.requestDevice({filters:[{services:[U(1)]}]});
+dev.addEventListener('gattserverdisconnected',()=>{rx=null;$('conn').textContent='Mất kết nối, bấm để nối lại'});
+const s=await(await dev.gatt.connect()).getPrimaryService(U(1));
+const tx=await s.getCharacteristic(U(3));await tx.startNotifications();
+tx.addEventListener('characteristicvaluechanged',onData);
+rx=await s.getCharacteristic(U(2));$('conn').textContent='Đã kết nối ✓';send('?')}
+catch(e){$('conn').textContent='Chưa kết nối được, bấm thử lại'}}
+draw();
+</script></body></html>
