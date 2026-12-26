@@ -55,7 +55,7 @@ let l=buf.split('\n');buf=l.pop();
 l.forEach(x=>{const [n,on,b,mode,period]=x.split(',').map(Number);
 if(S[n-1])S[n-1]={on,b,mode,period}});draw()}
 window.bleData=feed;
-window.bleState=(ok,msg)=>{rx=ok?true:null;$('conn').textContent=msg;if(ok){buf='';send('?')}};
+window.bleState=(ok,msg)=>{rx=ok?true:null;$('conn').textContent=msg;if(ok){buf='';send('wake');send('?')}};
 async function connect(){
 if(window.AndroidBle){AndroidBle.connect();return}
 if(!navigator.bluetooth){alert('Trình duyệt này không hỗ trợ Web Bluetooth. Dùng Chrome (Android) hoặc Bluefy (iPhone).');return}
@@ -64,7 +64,7 @@ dev.addEventListener('gattserverdisconnected',()=>{rx=null;$('conn').textContent
 const s=await(await dev.gatt.connect()).getPrimaryService(U(1));
 const tx=await s.getCharacteristic(U(3));await tx.startNotifications();
 tx.addEventListener('characteristicvaluechanged',onData);
-rx=await s.getCharacteristic(U(2));$('conn').textContent='Đã kết nối ✓';send('?')}
+rx=await s.getCharacteristic(U(2));$('conn').textContent='Đã kết nối ✓';send('wake');send('?')}
 catch(e){$('conn').textContent='Chưa kết nối được, bấm thử lại'}}
 draw();
 </script></body></html>
