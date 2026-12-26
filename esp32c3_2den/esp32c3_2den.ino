@@ -1,6 +1,6 @@
 /*
   ESP32-C3 dimmer 2 den v3: WiFi + Bluetooth LE (Nordic UART)
-  Den 1: GPIO0, Den 2: GPIO3 (moi chan: 220R -> B, B -- 10k -- GND)
+  Den 1: GPIO0, Den 2: GPIO2 (moi chan: 220R -> B, B -- 10k -- GND)
   WiFi "ESP32C3-Den" -> http://192.168.4.1
   Lenh (Serial hoac BLE): "1 50" do sang, "1 on", "1 off",
     "1 m3" hieu ung (0..5), "1 p500" chu ky ms, "t 15" hen tat (phut), "?"
@@ -16,7 +16,7 @@
 #include <BLE2902.h>
 #include <math.h>
 
-const int      PIN_DEN[2] = {0, 3};
+const int      PIN_DEN[2] = {0, 2};
 const int      PIN_BTN = 9;          // nut BOOT onboard
 const uint32_t PWM_FREQ = 5000;
 const uint8_t  PWM_BITS = 10;
